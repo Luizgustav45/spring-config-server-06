@@ -1,0 +1,14 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: store-build
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - '*'
+  endpoint:
+    health:
+      show-details: ALWAYS
